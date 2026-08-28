@@ -1,3 +1,5 @@
-To run, please do:
+
+
+To run the SimpleSwiftVideoFilterExample app, please do:
 
 pod install
